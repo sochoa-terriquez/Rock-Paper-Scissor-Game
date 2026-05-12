@@ -1,0 +1,1 @@
+This project uses Python to create a Rock, Paper, Scissors game. The user enters a choice, the computer randomly selects an option, and the program determines the winner based on the game rules.  Language used: Python Library used: random
